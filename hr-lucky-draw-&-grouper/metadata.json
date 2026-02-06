@@ -1,0 +1,5 @@
+{
+  "name": "HR Lucky Draw & Grouper",
+  "description": "An HR tool for managing lists, running animated lucky draws, and automatically creating random groups.",
+  "requestFramePermissions": []
+}
