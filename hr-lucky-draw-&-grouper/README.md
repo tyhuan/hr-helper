@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# HR Helper - Lucky Draw & Grouper
 
-# Run and deploy your AI Studio app
+A React application for HR tasks, including lucky draws and grouping.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1p4l6S7gqsbzh9Hym9Kh7hujG7wTHeU-R
+- Lucky Draw system
+- Grouping utility
+- Modern React + Vite architecture
 
-## Run Locally
+## Installation
 
-**Prerequisites:**  Node.js
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/tyhuan/hr-helper.git
+    cd hr-lucky-draw-&-grouper
+    ```
 
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Usage
+
+-   **Development Server**
+    ```bash
+    npm run dev
+    ```
+    Runs the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+
+-   **Build for Production**
+    ```bash
+    npm run build
+    ```
+    Builds the app for production to the `dist` folder.
+
+-   **Preview Production Build**
+    ```bash
+    npm run preview
+    ```
+
+## Deployment
+
+This project is configured to deploy automatically to **GitHub Pages** via GitHub Actions.
+
+1.  Go to your repository **Settings** > **Pages**.
+2.  Under "Build and deployment", select **GitHub Actions** as the source.
+3.  Push changes to the `main` or `master` branch to trigger the deployment.
+
+## Tech Stack
+
+-   React
+-   Vite
+-   TypeScript
+-   Tailwind CSS (inferred) / CSS
